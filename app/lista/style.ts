@@ -1,0 +1,81 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#f5f5f5',
+    padding: 20,
+    paddingTop: 50,
+  },
+  header: {
+    backgroundColor: '#9c0101',
+    padding: 15, 
+    paddingHorizontal: 40,
+    borderRadius: 10, 
+    alignItems: 'center',
+    alignSelf: 'center',
+    marginBottom: 25,
+    elevation: 4,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.2,
+  },
+  title: {
+    color: '#e0e0e0',
+    fontSize: 14,
+    textTransform: 'uppercase',
+    letterSpacing: 1,
+  },
+  totalValue: {
+    color: '#fff',
+    fontSize: 36,
+    fontWeight: 'bold',
+  },
+  tableHeader: {
+    flexDirection: 'row',
+    borderBottomWidth: 1,
+    borderBottomColor: '#ddd',
+    paddingBottom: 8,
+    marginBottom: 12,
+  },
+  columnLabel: {
+    fontWeight: 'bold',
+    color: '#666',
+    fontSize: 14,
+  },
+  row: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#fff',
+    padding: 15,
+    borderRadius: 10,
+    marginBottom: 10,
+    elevation: 1,
+  },
+  cellText: {
+    fontSize: 16,
+    color: '#333',
+  },
+  cellValue: {
+    fontSize: 16,
+    fontWeight: 'bold',
+    textAlign: 'right',
+    color: '#2e7d32',
+  },
+  buttonInsert: {
+    backgroundColor: '#000000',
+    flexDirection: 'row',
+    padding: 18,
+    borderRadius: 12,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginTop: 10,
+    elevation: 3,
+  },
+  buttonText: {
+    color: '#fff',
+    fontSize: 18,
+    fontWeight: 'bold',
+    marginLeft: 10,
+  },
+});
